@@ -1,4 +1,3 @@
-# weatherwhat-privacy
 # WeatherWhat — Privacy Policy & Data Safety
 
 This public repository hosts the official **Privacy Policy**, **Data Safety disclosures**, and **open-data attributions** for **WeatherWhat** across Android, iOS, iPadOS, and WebApp (PWA).
