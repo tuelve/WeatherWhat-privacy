@@ -27,7 +27,7 @@ WeatherWhat never transmits partial keystrokes while you type. Network requests 
 
 ## 4. On-Device Local Storage, Backup Exclusion & Deletion
 - Saved locations, recent offline forecast caches (automatically pruned after 14 days), and opt-in historical forecast snapshots (**Store History** toggle) are stored **exclusively locally on your device**:
-  - **iOS / iPadOS:** Stored in `Application Support` and the optional `group.app.weatherwhat` Home Screen Widget container, both marked `isExcludedFromBackup = true` so iCloud and Finder/iTunes backups do not export your location database.
+  - **iOS / iPadOS:** Stored in `Application Support` and the optional `group.io.github.tuelve.weatherwhat` Home Screen Widget container, both marked `isExcludedFromBackup = true` so iCloud and Finder/iTunes backups do not export your location database.
   - **Android:** Configured with `allowBackup="false"`, `fullBackupContent`, and Android 12+ `dataExtractionRules` excluding local app and Home Screen Widget files from both cloud backups and device-to-device transfers.
   - **Home Screen Widgets:** When placed on your Home Screen, OS-scheduled widget refreshes (~30 minutes) reuse only the saved 2-decimal (`~1.1 km`) rounded coordinates directly against `api.open-meteo.com` and never access device GPS in the background.
 - Removing a saved location (or replacing a previous GPS location) immediately purges its cached forecast, history snapshots, and climate normals from local storage.
